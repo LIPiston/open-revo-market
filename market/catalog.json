@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:35:18+00:00",
+  "generatedAt": "2026-12-30T07:52:52+00:00",
   "topic": "openrevo-plugin",
   "count": 7,
   "plugins": [
@@ -64,9 +64,9 @@
       "repo": "LIPiston/open-revo-market",
       "subpath": "plugin-market",
       "branch": "main",
-      "commit": "f0f14d8fe0b427131f738ddcf49ee152092a830d",
+      "commit": "1712f58189ede83277e0fd57174909e1b685c24d",
       "stars": 0,
-      "updatedAt": "2026-12-29T18:48:22Z",
+      "updatedAt": "2026-12-30T00:35:19Z",
       "license": null,
       "unreviewed": false,
       "capabilities": null,
